@@ -10,6 +10,106 @@ export interface BlogPost {
 
 export const blogPosts: BlogPost[] = [
   {
+    id: "briga-ordem-dos-passos-casal",
+    title: "Por que tentar se comunicar melhor no meio da briga costuma falhar",
+    excerpt:
+      "Com o corpo acelerado, as técnicas de comunicação ficam fora de alcance. Veja o que a pesquisa diz sobre inundação, o padrão de cobrança e afastamento e a ordem de passos que funciona numa briga de casal.",
+    date: "30 de novembro de 2026",
+    author: "Felipe Santos",
+    image: "/blog/briga-ordem-dos-passos-casal.jpg",
+    content: `
+      <h2>O problema aparece no corpo antes de aparecer nas palavras</h2>
+      <p>
+        Muitos casais já leram sobre escuta ativa, falar na primeira pessoa e evitar acusações. Na hora da briga, quase
+        nada disso acontece. A explicação mais comum é falta de esforço ou de vocabulário, e ela costuma estar errada.
+      </p>
+      <p>
+        John Gottman, que estudou casais em laboratório durante décadas, chama de inundação o estado em que o corpo
+        dispara durante uma discussão. A adrenalina sobe, o coração acelera e a atenção se volta para a ameaça. Segundo
+        Gottman, com o coração acima de cerca de 100 batimentos por minuto, a pessoa tem dificuldade para ouvir o que o
+        parceiro está dizendo. Nesse estado, a chance de atacar ou se defender aumenta, e as técnicas de comunicação que
+        a pessoa treinou ficam fora de alcance.
+      </p>
+      <p>
+        A implicação prática é direta: insistir em conversar bem enquanto um dos dois está inundado tende a piorar a
+        briga, mesmo quando os dois têm boa vontade.
+      </p>
+      <h2>O padrão de cobrança e afastamento</h2>
+      <p>
+        Em 1990, Andrew Christensen e Christopher Heavey descreveram um padrão frequente em casais em conflito: um dos
+        parceiros cobra, critica ou insiste no assunto, e o outro se afasta, muda de tema ou se cala. Cada reação aumenta
+        a do outro, e a briga escala mesmo que nenhum dos dois queira isso.
+      </p>
+      <p>
+        Um exemplo do consultório: um dos dois pergunta pela terceira vez sobre a conta atrasada. O outro responde
+        "depois a gente vê" e pega o celular. Quem perguntou sobe o tom. Quem respondeu sai da sala. Em dez minutos, a
+        conta atrasada saiu da conversa, e o assunto passou a ser quem desrespeitou quem.
+      </p>
+      <p>
+        Esse padrão se repete com temas diferentes: dinheiro, tarefas de casa, família de origem, sexo. Por isso, resolver
+        o tema da vez raramente encerra o problema: o casal que identifica o padrão consegue interromper a briga
+        seguinte logo no começo, qualquer que seja o assunto.
+      </p>
+      <h2>A ordem de passos</h2>
+      <ol>
+        <li><strong>Reconhecer o padrão em voz alta.</strong> Um dos dois diz uma frase combinada antes, como "estamos
+          naquele ciclo de novo". A frase descreve o que está acontecendo entre os dois e não acusa ninguém.</li>
+        <li><strong>Baixar a ativação.</strong> Gottman recomenda uma pausa de pelo menos 20 minutos para o corpo
+          voltar ao ritmo normal. Durante a pausa, ensaiar argumentos mantém a ativação alta. Caminhar, ouvir música ou
+          respirar devagar ajudam mais.</li>
+        <li><strong>Voltar ao assunto.</strong> Só então as técnicas de comunicação funcionam: cada um fala do que
+          sentiu e do que precisa, e o outro repete o que entendeu antes de responder.</li>
+      </ol>
+      <p>
+        Quem pede a pausa diz quando volta. Uma pausa sem hora de retorno costuma ser vivida pelo outro como abandono e
+        alimenta o próprio padrão de cobrança e afastamento.
+      </p>
+      <h2>O que a terapia de casal faz com isso</h2>
+      <p>
+        A terapia comportamental integrativa de casal (IBCT), que uso na clínica, foi desenvolvida por Andrew
+        Christensen e Neil Jacobson. Ela começa com uma avaliação em que o terapeuta descreve com os dois o padrão de
+        briga do casal, incluindo as diferenças e sensibilidades que o alimentam. O objetivo é que os dois passem a
+        enxergar o ciclo como algo que acontece entre eles, e deixem de ver o outro como o culpado.
+      </p>
+      <p>
+        Num ensaio clínico publicado em 2004, Christensen e colegas acompanharam 134 casais em sofrimento grave e
+        crônico. Ao fim do tratamento, 71% dos casais em IBCT tinham melhorado de forma confiável ou se recuperado na
+        escala de ajustamento conjugal usada no estudo. Cinco anos depois, cerca de metade dos casais do estudo seguia
+        significativamente melhor do que no início.
+      </p>
+      <h2>Um exercício para fazer a dois</h2>
+      <ol>
+        <li>Num momento calmo, escolham juntos uma frase curta para nomear o ciclo.</li>
+        <li>Combinem que qualquer um pode usar a frase, e que quem usar marca a hora de retomar a conversa, entre 20
+          minutos e 24 horas depois.</li>
+        <li>Depois da próxima briga, conversem sobre o que aconteceu: a frase foi dita? A volta aconteceu no horário?</li>
+      </ol>
+      <p>
+        Se as brigas envolvem medo, ameaças, humilhação ou violência, esse exercício não basta, e o caminho é procurar
+        ajuda profissional.
+      </p>
+      <h2>Para ir além</h2>
+      <p>
+        Comece pelo <a href="/mapa/">diagnóstico gratuito do casal</a>, que mostra o padrão de conflito que vocês
+        repetem. O diagnóstico é uma avaliação educativa, não um diagnóstico psicológico, e não substitui avaliação
+        profissional. Depois, o livro <a href="/livro/">Mapa Afetivo</a> trata de brigas que se repetem e da terapia
+        comportamental de casal no Capítulo 8. O ebook custa R$&nbsp;39.
+      </p>
+      <p>
+        Atendo casais online, em português e inglês, com experiência em casais interculturais.
+        <em>Online couples therapy in Portuguese and English.</em>
+      </p>
+      <p><em>Referências: Gottman, J. M., &amp; Silver, N. (1999). The Seven Principles for Making Marriage Work. Crown.
+        Christensen, A., &amp; Heavey, C. L. (1990). Gender and social structure in the demand/withdraw pattern of marital
+        conflict. Journal of Personality and Social Psychology, 59(1), 73–81. Christensen, A., Atkins, D. C., Berns, S.,
+        Wheeler, J., Baucom, D. H., &amp; Simpson, L. E. (2004). Traditional versus integrative behavioral couple therapy
+        for significantly and chronically distressed married couples. Journal of Consulting and Clinical Psychology,
+        72(2), 176–191. Christensen, A., Atkins, D. C., Baucom, B., &amp; Yi, J. (2010). Marital status and satisfaction
+        five years following a randomized clinical trial comparing traditional versus integrative behavioral couple
+        therapy. Journal of Consulting and Clinical Psychology, 78(2), 225–235.</em></p>
+    `,
+  },
+  {
     id: "compromisso-decisao-casal",
     title: "Compromisso no casal: a decisão de continuar, tomada de novo no dia da briga",
     excerpt:

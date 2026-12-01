@@ -16,7 +16,7 @@
       "reciclado_metricas": null,
       "blog_slug": "pesquisa-192-pessoas-intimidade-compromisso",
       "veredito": null,
-      "observacao": "Avaliação de 23/11/2026: o post agendado para 14/11 não foi publicado (Metricool: 'You have reached your Metricool account limit'). Sem métricas; veredito pendente até ser republicado."
+      "observacao": "Avaliação de 23/11/2026: o post agendado para 14/11 não foi publicado (Metricool: 'You have reached your Metricool account limit'). Sem métricas; veredito pendente até ser republicado. Avaliação de 30/11/2026: continua sem publicação no feed (nenhum post do feed no Metricool depois de 12/11); veredito segue pendente."
     },
     {
       "id": "r02_parceiro_ideal",
@@ -32,7 +32,8 @@
       "reciclado_url": null,
       "reciclado_metricas": null,
       "blog_slug": "parceiro-ideal-parceiro-real",
-      "veredito": null
+      "veredito": null,
+      "observacao": "Em 30/11/2026 o post agendado para 28/11 apareceu no Metricool com status ERROR ('You have reached your Metricool account limit'); não foi publicado. Precisa ser reagendado depois de resolver o limite."
     },
     {
       "id": "r03_aplicativos",
@@ -65,6 +66,23 @@
       "reciclado_metricas": null,
       "blog_slug": "compromisso-decisao-casal",
       "veredito": null
+    },
+    {
+      "id": "r05_ordem_da_briga",
+      "original_url": "https://www.instagram.com/p/DZOF45iDITT/",
+      "original_data": "2026-06-05",
+      "original_metricas": {
+        "alcance": 591,
+        "interacoes": 64,
+        "salvamentos": 11,
+        "compartilhamentos": 9
+      },
+      "reciclado_data": "2026-12-19T19:00:00-03:00",
+      "reciclado_url": null,
+      "reciclado_metricas": null,
+      "blog_slug": "briga-ordem-dos-passos-casal",
+      "veredito": null,
+      "observacao": "Agendado no Metricool em 30/11/2026 (uuid -1657628577692236746). O feed já tem posts sobre pausa e conflito em 15/12 e 17/12; este foca no padrão cobrança-afastamento e na IBCT."
     }
   ]
 }
