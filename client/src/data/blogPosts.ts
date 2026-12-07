@@ -10,6 +10,107 @@ export interface BlogPost {
 
 export const blogPosts: BlogPost[] = [
   {
+    id: "lealdade-compromisso-percebido",
+    title: "Lealdade no casal: por que o compromisso que você percebe no outro pesa tanto na satisfação",
+    excerpt:
+      "Num estudo com mais de 11 mil casais, o compromisso percebido no parceiro foi a característica da relação que mais previu a satisfação. Veja o que a pesquisa diz e como os atos pequenos entram nessa conta.",
+    date: "7 de dezembro de 2026",
+    author: "Felipe Santos",
+    image: "/blog/lealdade-compromisso-percebido.jpg",
+    content: `
+      <h2>O que 11 mil casais mostraram</h2>
+      <p>
+        Em 2020, Samantha Joel e um grupo grande de pesquisadores reuniram 43 estudos longitudinais sobre casais, com
+        mais de 11 mil casais no total. Eles usaram aprendizado de máquina para testar quais variáveis previam melhor a
+        satisfação com a relação. As variáveis foram separadas em dois grupos: características de cada pessoa, como
+        personalidade e histórico de apego, e características da relação, como conflito, apreciação e vida sexual.
+      </p>
+      <p>
+        As características da relação previram a satisfação com bem mais força do que as individuais. Entre elas, a
+        primeira da lista foi o compromisso percebido no parceiro, ou seja, o quanto a pessoa acredita que o outro está
+        comprometido com a relação. Vieram depois a apreciação, a satisfação sexual, a satisfação percebida no parceiro e
+        o conflito.
+      </p>
+      <p>
+        O dado tem uma consequência prática. A satisfação de uma pessoa depende em boa parte de uma avaliação que ela faz
+        sobre o outro, e essa avaliação é construída com o que ela observa no cotidiano.
+      </p>
+
+      <h2>De onde vem o compromisso</h2>
+      <p>
+        Caryl Rusbult propôs, em 1980, o modelo de investimento. Segundo esse modelo, o compromisso com uma relação
+        depende de três fatores: a satisfação com ela, o quanto a pessoa já investiu (tempo, amizades em comum, planos,
+        bens) e a qualidade das alternativas disponíveis, como outra relação possível ou a vida sozinho. Quanto maiores a
+        satisfação e o investimento, e quanto menos atraentes as alternativas, maior o compromisso.
+      </p>
+      <p>
+        Em 2019, Tran, Judge e Kashima publicaram uma meta-análise atualizada sobre o modelo, reunindo estudos feitos
+        desde a formulação original, e encontraram apoio para ele. É por isso que o modelo continua sendo uma das
+        referências mais usadas para estudar compromisso em casais.
+      </p>
+
+      <h2>Como o compromisso fica visível</h2>
+      <p>
+        Ninguém tem acesso direto ao compromisso do outro. Cada parceiro chega a uma conclusão a partir de sinais, e boa
+        parte deles aparece em situações pequenas, em que existe um atalho fácil. Alguns exemplos:
+      </p>
+      <ul>
+        <li>uma piada às custas do parceiro numa roda de amigos, que rende risada e deixa o outro exposto;</li>
+        <li>uma conversa frequente com um ex ou com um colega que você prefere não mencionar em casa;</li>
+        <li>uma crítica dita em público, num tom que você não usaria a sós;</li>
+        <li>deixar passar sem resposta um comentário de um familiar que desqualifica o parceiro.</li>
+      </ul>
+      <p>
+        Nenhum desses episódios encerra uma relação. Somados, eles alimentam a conclusão de que o outro protege pouco o
+        vínculo, e, pelos dados de Joel, essa conclusão pesa na satisfação. No post que deu origem a este texto, chamei esse
+        conjunto de escolhas de lealdade: aquilo que a pessoa faz quando a omissão seria mais cômoda.
+      </p>
+      <p>
+        Em casais interculturais, a lista costuma ganhar itens próprios. Um exemplo é o parceiro que traduz, ou deixa de
+        traduzir, uma crítica da própria família ao outro durante uma visita. O critério é o mesmo: o que o outro
+        observa nessa hora entra na avaliação dele sobre o seu compromisso.
+      </p>
+
+      <h2>O que a terapia de casal faz com isso</h2>
+      <p>
+        Na terapia comportamental integrativa de casal (IBCT), que uso na clínica, o trabalho começa descrevendo com os
+        dois as situações concretas em que um se sentiu desprotegido pelo outro. A partir daí, o casal combina mudanças de
+        comportamento específicas e, ao mesmo tempo, aprende a entender as reações do parceiro sem tratá-las como ataque.
+        Uma acusação geral como "você não se importa comigo" vira uma lista de situações em que dá para agir.
+      </p>
+
+      <h2>Um exercício para fazer a dois</h2>
+      <p>
+        Cada um anota sozinho duas situações da última semana em que se sentiu protegido pelo outro e uma em que não se
+        sentiu. Escrevam o que aconteceu, onde e quem estava junto. Depois, leiam as listas um para o outro, sem
+        interromper. Para a situação negativa, façam um combinado concreto, por exemplo: "quando minha mãe criticar você
+        na mesa, eu respondo na hora". Daqui a uma semana, revejam se o combinado foi cumprido.
+      </p>
+      <p>
+        Se as situações envolvem traição repetida, ameaças, humilhação ou violência, o exercício não basta, e o caminho é
+        procurar ajuda profissional.
+      </p>
+
+      <h2>Para ir além</h2>
+      <p>
+        Comece pelo <a href="/mapa/">diagnóstico gratuito do casal</a>, que mostra como estão os pilares da relação de
+        vocês. O diagnóstico é uma avaliação educativa, não um diagnóstico psicológico, e não substitui avaliação
+        profissional. Depois, o livro <a href="/livro/">Mapa Afetivo</a> trata dos preditores de satisfação, com o estudo
+        de Joel (2020), no Capítulo 6. O ebook custa R$&nbsp;39.
+      </p>
+      <p>
+        Atendo casais online, em português e inglês, com experiência em casais interculturais.
+        <em>Online couples therapy in Portuguese and English.</em>
+      </p>
+      <p><em>Referências: Joel, S., Eastwick, P. W., Allison, C. J., et al. (2020). Machine learning uncovers the most
+        robust self-report predictors of relationship quality across 43 longitudinal couples studies. Proceedings of the
+        National Academy of Sciences, 117(32), 19061–19071. Rusbult, C. E. (1980). Commitment and satisfaction in
+        romantic associations: A test of the investment model. Journal of Experimental Social Psychology, 16(2),
+        172–186. Tran, P., Judge, M., &amp; Kashima, Y. (2019). Commitment in relationships: An updated meta-analysis of
+        the Investment Model. Personal Relationships, 26(1), 158–180.</em></p>
+    `,
+  },
+  {
     id: "briga-ordem-dos-passos-casal",
     title: "Por que tentar se comunicar melhor no meio da briga costuma falhar",
     excerpt:
