@@ -16,7 +16,7 @@
       "reciclado_metricas": null,
       "blog_slug": "pesquisa-192-pessoas-intimidade-compromisso",
       "veredito": null,
-      "observacao": "Avaliação de 23/11/2026: o post agendado para 14/11 não foi publicado (Metricool: 'You have reached your Metricool account limit'). Sem métricas; veredito pendente até ser republicado. Avaliação de 30/11/2026: continua sem publicação no feed (nenhum post do feed no Metricool depois de 12/11); veredito segue pendente."
+      "observacao": "Avaliação de 23/11/2026: o post agendado para 14/11 não foi publicado (Metricool: 'You have reached your Metricool account limit'). Sem métricas; veredito pendente até ser republicado. Avaliação de 30/11/2026: continua sem publicação no feed (nenhum post do feed no Metricool depois de 12/11); veredito segue pendente. Avaliação de 07/12/2026: nenhum post do feed nesta data; segue sem publicação e sem veredito. O r03 saiu normalmente em 05/12, então o limite do Metricool parece resolvido; vale reagendar."
     },
     {
       "id": "r02_parceiro_ideal",
@@ -33,7 +33,7 @@
       "reciclado_metricas": null,
       "blog_slug": "parceiro-ideal-parceiro-real",
       "veredito": null,
-      "observacao": "Em 30/11/2026 o post agendado para 28/11 apareceu no Metricool com status ERROR ('You have reached your Metricool account limit'); não foi publicado. Precisa ser reagendado depois de resolver o limite."
+      "observacao": "Em 30/11/2026 o post agendado para 28/11 apareceu no Metricool com status ERROR ('You have reached your Metricool account limit'); não foi publicado. Precisa ser reagendado depois de resolver o limite. Avaliação de 07/12/2026: nenhum post do feed nesta data; segue sem publicação e sem veredito. O r03 saiu normalmente em 05/12, então o limite do Metricool parece resolvido; vale reagendar."
     },
     {
       "id": "r03_aplicativos",
@@ -46,10 +46,11 @@
         "compartilhamentos": 18
       },
       "reciclado_data": "2026-12-05T19:00:00-03:00",
-      "reciclado_url": null,
+      "reciclado_url": "https://www.instagram.com/p/DglTk0eCdw9/",
       "reciclado_metricas": null,
       "blog_slug": "aplicativos-parceiro-ideal-satisfacao",
-      "veredito": null
+      "veredito": null,
+      "observacao": "Publicado em 05/12/2026. Em 07/12 ainda tinha menos de 7 dias; métricas e veredito na próxima rodada."
     },
     {
       "id": "r04_compromisso",
@@ -83,6 +84,23 @@
       "blog_slug": "briga-ordem-dos-passos-casal",
       "veredito": null,
       "observacao": "Agendado no Metricool em 30/11/2026 (uuid -1657628577692236746). O feed já tem posts sobre pausa e conflito em 15/12 e 17/12; este foca no padrão cobrança-afastamento e na IBCT."
+    },
+    {
+      "id": "r06_lealdade",
+      "original_url": "https://www.instagram.com/p/DTigswREnqe/",
+      "original_data": "2026-01-15",
+      "original_metricas": {
+        "alcance": 639,
+        "interacoes": 56,
+        "salvamentos": 7,
+        "compartilhamentos": 9
+      },
+      "reciclado_data": "2026-12-26T19:00:00-03:00",
+      "reciclado_url": null,
+      "reciclado_metricas": null,
+      "blog_slug": "lealdade-compromisso-percebido",
+      "veredito": null,
+      "observacao": "Agendado no Metricool em 07/12/2026 (uuid -8416334770436619929). Foco no compromisso percebido (Joel 2020, Capítulo 6) para não repetir o r04, que trata do compromisso como decisão."
     }
   ]
 }
