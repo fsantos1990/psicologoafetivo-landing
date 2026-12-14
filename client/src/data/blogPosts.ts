@@ -10,6 +10,105 @@ export interface BlogPost {
 
 export const blogPosts: BlogPost[] = [
   {
+    id: "slow-dating-compromisso-alternativas",
+    title: "Slow dating e compromisso: o que o modelo de investimento diz sobre ir devagar",
+    excerpt:
+      "Conhecer alguém com calma ajuda pouco se o aplicativo continua aberto. O modelo de Caryl Rusbult mostra quais fatores fazem o compromisso crescer no começo de um namoro, e a velocidade não está entre eles.",
+    date: "14 de dezembro de 2026",
+    author: "Felipe Santos",
+    image: "/blog/slow-dating-compromisso-alternativas.jpg",
+    content: `
+      <h2>O que é slow dating</h2>
+      <p>
+        Slow dating é o nome dado à proposta de conhecer menos pessoas ao mesmo tempo e com mais calma, como resposta ao
+        ritmo dos aplicativos, em que se passa por dezenas de perfis em poucos minutos. A ideia costuma vir com
+        recomendações como marcar menos encontros por semana, conversar mais antes de sair e não apressar rótulos.
+      </p>
+      <p>
+        A proposta parte de uma suposição: que a velocidade do começo é o que atrapalha a formação de um vínculo. A
+        pesquisa sobre compromisso em relações amorosas permite testar essa suposição.
+      </p>
+
+      <h2>O modelo de investimento</h2>
+      <p>
+        Em 1980, a psicóloga Caryl Rusbult propôs o modelo de investimento para explicar por que algumas pessoas
+        continuam numa relação e outras saem. No modelo, o compromisso depende de três fatores:
+      </p>
+      <ul>
+        <li>a satisfação com a relação, ou seja, o quanto ela atende ao que a pessoa espera;</li>
+        <li>o investimento, que inclui tempo, planos em comum, amigos apresentados e tudo o que se perderia com o fim;</li>
+        <li>a qualidade das alternativas, como outra pessoa disponível ou a vida sozinho.</li>
+      </ul>
+      <p>
+        Mais satisfação e mais investimento aumentam o compromisso. Alternativas atraentes reduzem. O ritmo com que a
+        relação começou não faz parte da conta.
+      </p>
+
+      <h2>O que aconteceu com namoros reais</h2>
+      <p>
+        Em 1983, Rusbult publicou um estudo em que acompanhou estudantes universitários em namoro durante meses, com
+        questionários repetidos ao longo do período. O compromisso cresceu nos namoros em que os investimentos
+        aumentaram e as alternativas perderam atração. Os participantes com mais compromisso tiveram mais chance de
+        continuar juntos até o fim do acompanhamento.
+      </p>
+      <p>
+        Em 2003, Benjamin Le e Christopher Agnew reuniram dezenas de estudos sobre o modelo numa meta-análise e
+        encontraram apoio para os três fatores. O modelo segue entre os mais usados para estudar compromisso em casais.
+      </p>
+
+      <h2>Onde o slow dating falha</h2>
+      <p>
+        Pelo modelo, o que pesa no início de um namoro é o que cada um passa a investir e o quanto as outras opções
+        continuam atraentes. Uma pessoa pode encontrar alguém uma vez por semana, com toda a calma recomendada, e manter
+        o perfil ativo, três conversas paralelas e a decisão de "ver no que dá" por tempo indeterminado. Nesse caso, a
+        qualidade percebida das alternativas continua alta, que é exatamente o fator que reduz o compromisso.
+      </p>
+      <p>
+        Na clínica, isso aparece quando alguém descreve meses de encontros tranquilos sem nenhum plano em comum e sem
+        ter apresentado a outra pessoa a ninguém. A calma serviu para adiar uma decisão. No livro, trato desse tema no
+        capítulo sobre aplicativos, escolha e abundância, porque a oferta constante de perfis mantém as alternativas
+        sempre à vista.
+      </p>
+      <p>
+        Ir devagar continua sendo uma escolha razoável para quem precisa de tempo para confiar. O critério útil é outro:
+        se, com o passar das semanas, o investimento aumenta e as alternativas perdem espaço.
+      </p>
+
+      <h2>Um exercício para quem está conhecendo alguém</h2>
+      <p>
+        Depois de quatro encontros com a mesma pessoa, anote em duas colunas:
+      </p>
+      <ul>
+        <li>o que você já investiu ali: horas juntos, planos feitos para as próximas semanas, amigos ou familiares que
+          conheceram a pessoa;</li>
+        <li>quantas conversas paralelas você mantém e com que frequência abre o aplicativo.</li>
+      </ul>
+      <p>
+        Repita a anotação duas semanas depois. Se a segunda coluna cresce e a primeira fica parada, vale perguntar a si
+        mesmo o que está impedindo a decisão. Às vezes a resposta é que a relação não interessa, e isso também é uma
+        informação útil para as duas pessoas.
+      </p>
+
+      <h2>Para ir além</h2>
+      <p>
+        Comece pelo <a href="/mapa/">diagnóstico gratuito do casal</a>, que mostra como estão os pilares da relação. O
+        diagnóstico é uma avaliação educativa, não um diagnóstico psicológico, e não substitui avaliação profissional.
+        Depois, o livro <a href="/livro/">Mapa Afetivo</a> trata de aplicativos, escolha e abundância no Capítulo 3. O
+        ebook custa R$&nbsp;39.
+      </p>
+      <p>
+        Atendo casais online, em português e inglês, com experiência em casais interculturais.
+        <em>Online couples therapy in Portuguese and English.</em>
+      </p>
+      <p><em>Referências: Rusbult, C. E. (1980). Commitment and satisfaction in romantic associations: A test of the
+        investment model. Journal of Experimental Social Psychology, 16(2), 172–186. Rusbult, C. E. (1983). A
+        longitudinal test of the investment model: The development (and deterioration) of satisfaction and commitment in
+        heterosexual involvements. Journal of Personality and Social Psychology, 45(1), 101–117. Le, B., &amp; Agnew,
+        C. R. (2003). Commitment and its theorized determinants: A meta-analysis of the Investment Model. Personal
+        Relationships, 10(1), 37–57.</em></p>
+    `,
+  },
+  {
     id: "lealdade-compromisso-percebido",
     title: "Lealdade no casal: por que o compromisso que você percebe no outro pesa tanto na satisfação",
     excerpt:
