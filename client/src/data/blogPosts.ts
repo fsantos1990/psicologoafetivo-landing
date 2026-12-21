@@ -10,6 +10,109 @@ export interface BlogPost {
 
 export const blogPosts: BlogPost[] = [
   {
+    id: "escolher-parceiro-dia-ruim",
+    title: "Como escolher melhor um parceiro: observe o que a pessoa faz no seu dia ruim",
+    excerpt:
+      "Um estudo com 131 casais jovens ligou a satisfação à intimidade, ao compromisso e ao que cada um faz quando o outro está mal. Veja o que foi medido e como usar isso nos primeiros meses de uma relação.",
+    date: "21 de dezembro de 2026",
+    author: "Felipe Santos",
+    image: "/blog/escolher-parceiro-dia-ruim.jpg",
+    content: `
+      <h2>Por que olhar para o comportamento</h2>
+      <p>
+        Muita gente que repete relações difíceis conclui que escolheu a pessoa errada mais uma vez. Na clínica, quando
+        pergunto o que levou à escolha, a resposta costuma falar de atração, de afinidade de gostos ou de uma lista de
+        qualidades. Poucas pessoas mencionam como o parceiro reagia quando elas estavam mal.
+      </p>
+      <p>
+        Esse dado é observável desde os primeiros meses e aparece com frequência na pesquisa sobre satisfação no
+        relacionamento. Um estudo de 2022 mostra por quê.
+      </p>
+
+      <h2>O estudo com 131 casais</h2>
+      <p>
+        As pesquisadoras Maria Jitaru e Maria Nicoleta Turliuc avaliaram 131 casais heterossexuais jovens, num total de
+        262 pessoas. A idade média era de cerca de 22 anos para as mulheres e 24 para os homens, e os casais estavam
+        juntos havia pouco mais de dois anos, em média. Para participar, a relação precisava ter pelo menos seis meses.
+      </p>
+      <p>Cada pessoa respondeu a questionários sobre quatro pontos:</p>
+      <ul>
+        <li>satisfação com a relação;</li>
+        <li>compromisso, medido pela escala do modelo de investimento;</li>
+        <li>intimidade;</li>
+        <li>o que ela faz para mudar o humor do parceiro quando ele está mal.</li>
+      </ul>
+      <p>
+        Como os dois membros do casal responderam, foi possível analisar o efeito das respostas de uma pessoa sobre a
+        satisfação dela e sobre a satisfação do parceiro.
+      </p>
+
+      <h2>Intimidade e compromisso</h2>
+      <p>
+        Quem relatava mais intimidade e mais compromisso estava mais satisfeito com a própria relação. Nos homens, a
+        intimidade relatada pela parceira também previu a satisfação deles.
+      </p>
+      <p>
+        O resultado é parecido com o da minha dissertação de mestrado, com 192 participantes, em que intimidade e
+        compromisso explicaram a saúde da relação. Os dois são pilares da teoria triangular do amor, de Robert
+        Sternberg, e ambos dependem do que acontece entre duas pessoas específicas ao longo do tempo.
+      </p>
+
+      <h2>O que cada um faz quando o outro está mal</h2>
+      <p>O estudo separou as reações ao mal-estar do parceiro em dois grupos.</p>
+      <ul>
+        <li>Reações que melhoram o humor: ouvir o problema, dar um conselho útil, fazer algo gentil, fazer o outro rir,
+          falar das qualidades dele e passar tempo junto.</li>
+        <li>Reações que pioram o humor: apontar os defeitos do outro, agir com irritação e explicar como ele magoou
+          alguém.</li>
+      </ul>
+      <p>
+        Os homens estavam menos satisfeitos quando a parceira usava as reações que pioram o humor. As mulheres que mais
+        tentavam melhorar o humor do parceiro relatavam mais satisfação com a relação. As reações dos dois também
+        alteraram a força da ligação entre compromisso e satisfação, ou seja, o peso do compromisso na satisfação
+        dependeu do que acontecia nos momentos difíceis.
+      </p>
+      <p>
+        O estudo é transversal, feito num único momento, com casais jovens. Ele mostra associações e não permite afirmar
+        que uma coisa causou a outra. Mesmo assim, indica um comportamento concreto que vale observar.
+      </p>
+
+      <h2>Um exercício para os primeiros meses</h2>
+      <p>
+        Se você está conhecendo alguém, anote os dias em que chegou mal, cansado ou preocupado, e o que a pessoa fez em
+        seguida. Use duas colunas:
+      </p>
+      <ul>
+        <li>na primeira, reações como ouvir, propor algo juntos, fazer rir ou ajudar a resolver;</li>
+        <li>na segunda, reações como apontar o que você errou, mudar de assunto com irritação ou cobrar algo naquela
+          hora.</li>
+      </ul>
+      <p>
+        Depois de cinco episódios, compare as colunas antes de decidir se a relação avança. Faça o mesmo exercício
+        sobre você: o estudo mediu o que cada pessoa faz pelo parceiro, e a sua coluna também conta.
+      </p>
+      <p>
+        Em casais que já estão juntos há anos, o exercício serve para conversar. Cada um conta ao outro qual reação
+        ajudou da última vez que estava mal e qual piorou.
+      </p>
+
+      <h2>Para ir além</h2>
+      <p>
+        Comece pelo <a href="/mapa/">diagnóstico gratuito do casal</a>, que mostra como estão os pilares da relação. O
+        diagnóstico é uma avaliação educativa, não um diagnóstico psicológico, e não substitui avaliação profissional.
+        Depois, o livro <a href="/livro/">Mapa Afetivo</a> trata de intimidade, compromisso e da minha pesquisa com 192
+        participantes no Capítulo 4. O ebook custa R$&nbsp;39.
+      </p>
+      <p>
+        Atendo casais online, em português e inglês, com experiência em casais interculturais.
+        <em>Online couples therapy in Portuguese and English.</em>
+      </p>
+      <p><em>Referência: Jitaru, M., &amp; Turliuc, M. N. (2022). The moderator role of interpersonal emotion
+        regulation on the associations between commitment, intimacy, and couple satisfaction. International Journal of
+        Environmental Research and Public Health, 19(17), 10506. https://doi.org/10.3390/ijerph191710506</em></p>
+    `,
+  },
+  {
     id: "slow-dating-compromisso-alternativas",
     title: "Slow dating e compromisso: o que o modelo de investimento diz sobre ir devagar",
     excerpt:
