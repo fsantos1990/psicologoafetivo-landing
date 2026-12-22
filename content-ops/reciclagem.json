@@ -16,7 +16,7 @@
       "reciclado_metricas": null,
       "blog_slug": "pesquisa-192-pessoas-intimidade-compromisso",
       "veredito": null,
-      "observacao": "Avaliação de 23/11/2026: o post agendado para 14/11 não foi publicado (Metricool: 'You have reached your Metricool account limit'). Sem métricas; veredito pendente até ser republicado. Avaliação de 30/11/2026: continua sem publicação no feed (nenhum post do feed no Metricool depois de 12/11); veredito segue pendente. Avaliação de 07/12/2026: nenhum post do feed nesta data; segue sem publicação e sem veredito. O r03 saiu normalmente em 05/12, então o limite do Metricool parece resolvido; vale reagendar. Avaliação de 14/12/2026: segue sem publicação; o erro de limite do Metricool voltou em 11 a 13/12."
+      "observacao": "Avaliação de 23/11/2026: o post agendado para 14/11 não foi publicado (Metricool: 'You have reached your Metricool account limit'). Sem métricas; veredito pendente até ser republicado. Avaliação de 30/11/2026: continua sem publicação no feed (nenhum post do feed no Metricool depois de 12/11); veredito segue pendente. Avaliação de 07/12/2026: nenhum post do feed nesta data; segue sem publicação e sem veredito. O r03 saiu normalmente em 05/12, então o limite do Metricool parece resolvido; vale reagendar. Avaliação de 14/12/2026: segue sem publicação; o erro de limite do Metricool voltou em 11 a 13/12. Avaliação de 21/12/2026: segue sem publicação (nenhum post do feed depois de 08/12; o erro de limite do Metricool continuou até 18/12 em posts, reels e stories); veredito pendente."
     },
     {
       "id": "r02_parceiro_ideal",
@@ -33,7 +33,7 @@
       "reciclado_metricas": null,
       "blog_slug": "parceiro-ideal-parceiro-real",
       "veredito": null,
-      "observacao": "Em 30/11/2026 o post agendado para 28/11 apareceu no Metricool com status ERROR ('You have reached your Metricool account limit'); não foi publicado. Precisa ser reagendado depois de resolver o limite. Avaliação de 07/12/2026: nenhum post do feed nesta data; segue sem publicação e sem veredito. O r03 saiu normalmente em 05/12, então o limite do Metricool parece resolvido; vale reagendar. Avaliação de 14/12/2026: segue sem publicação; o erro de limite do Metricool voltou em 11 a 13/12."
+      "observacao": "Em 30/11/2026 o post agendado para 28/11 apareceu no Metricool com status ERROR ('You have reached your Metricool account limit'); não foi publicado. Precisa ser reagendado depois de resolver o limite. Avaliação de 07/12/2026: nenhum post do feed nesta data; segue sem publicação e sem veredito. O r03 saiu normalmente em 05/12, então o limite do Metricool parece resolvido; vale reagendar. Avaliação de 14/12/2026: segue sem publicação; o erro de limite do Metricool voltou em 11 a 13/12. Avaliação de 21/12/2026: segue sem publicação (nenhum post do feed depois de 08/12; o erro de limite do Metricool continuou até 18/12 em posts, reels e stories); veredito pendente."
     },
     {
       "id": "r03_aplicativos",
@@ -72,7 +72,7 @@
       "reciclado_metricas": null,
       "blog_slug": "compromisso-decisao-casal",
       "veredito": null,
-      "observacao": "Avaliação de 14/12/2026: o post agendado para 12/12 apareceu no Metricool com status ERROR ('You have reached your Metricool account limit'); não foi publicado. Stories e reel de 11 e 13/12 tiveram o mesmo erro. Precisa ser reagendado depois de resolver o limite."
+      "observacao": "Avaliação de 14/12/2026: o post agendado para 12/12 apareceu no Metricool com status ERROR ('You have reached your Metricool account limit'); não foi publicado. Stories e reel de 11 e 13/12 tiveram o mesmo erro. Precisa ser reagendado depois de resolver o limite. Avaliação de 21/12/2026: segue sem publicação (nenhum post do feed depois de 08/12; o erro de limite do Metricool continuou até 18/12 em posts, reels e stories); veredito pendente."
     },
     {
       "id": "r05_ordem_da_briga",
@@ -89,7 +89,7 @@
       "reciclado_metricas": null,
       "blog_slug": "briga-ordem-dos-passos-casal",
       "veredito": null,
-      "observacao": "Agendado no Metricool em 30/11/2026 (uuid -1657628577692236746). O feed já tem posts sobre pausa e conflito em 15/12 e 17/12; este foca no padrão cobrança-afastamento e na IBCT."
+      "observacao": "Agendado no Metricool em 30/11/2026 (uuid -1657628577692236746). O feed já tem posts sobre pausa e conflito em 15/12 e 17/12; este foca no padrão cobrança-afastamento e na IBCT. Em 21/12/2026 o post de 19/12 apareceu no Metricool com status ERROR ('You have reached your Metricool account limit'); não foi publicado. Precisa ser reagendado."
     },
     {
       "id": "r06_lealdade",
@@ -124,6 +124,23 @@
       "blog_slug": "slow-dating-compromisso-alternativas",
       "veredito": null,
       "observacao": "Agendado no Metricool em 14/12/2026 (uuid 8335619896384901089). O post de 16/06 (DZpcqApDfPW), que ficaria à frente no ranking, foi pulado por tratar de grupo de supervisão. Foco no modelo de investimento aplicado ao começo do namoro (Capítulo 3), para não repetir o r06."
+    },
+    {
+      "id": "r08_dia_ruim",
+      "original_url": "https://www.instagram.com/p/DYfPSzRjBuD/",
+      "original_data": "2026-05-18",
+      "original_metricas": {
+        "alcance": 540,
+        "interacoes": 43,
+        "salvamentos": 7,
+        "compartilhamentos": 11
+      },
+      "reciclado_data": "2027-01-09T19:00:00-03:00",
+      "reciclado_url": null,
+      "reciclado_metricas": null,
+      "blog_slug": "escolher-parceiro-dia-ruim",
+      "veredito": null,
+      "observacao": "Agendado no Metricool em 21/12/2026 (uuid 6372971856408692112). Original: 'Você não escolheu a pessoa errada', com referência a Jitaru & Turliuc (2022). Foco no que o parceiro faz quando o outro está mal (regulação interpessoal das emoções) e em intimidade e compromisso (Capítulo 4). Os sábados 26/12 e 02/01 já tinham r06 e r07."
     }
   ]
 }
